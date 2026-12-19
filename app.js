@@ -1229,11 +1229,17 @@ dom.btnSpeed.addEventListener('click', () => {
       showToast(state.isLooping ? 'लूप चालू (Repeat On)' : 'लूप बंद (Repeat Off)');
     });
 
-    // Auto-Scroll Toggle
+    // Auto-Scroll & Highlight Toggle
     dom.btnAutoScroll.addEventListener('click', () => {
       state.autoScroll = !state.autoScroll;
       dom.btnAutoScroll.classList.toggle('active', state.autoScroll);
-      showToast(state.autoScroll ? 'ऑटो-स्क्रॉल चालू' : 'ऑटो-स्क्रॉल बंद');
+      if (!state.autoScroll) {
+        scrollAnimToken++;
+        clearHighlights();
+      } else if (state.activeTab === 'chalisa' && audio && (!audio.paused || audio.currentTime > 0)) {
+        syncChaupaiHighlight(audio.currentTime);
+      }
+      showToast(state.autoScroll ? 'ऑटो-स्क्रॉल व हाइलाइट चालू' : 'ऑटो-स्क्रॉल व हाइलाइट बंद');
     });
 
     // Volume Slider
@@ -1332,6 +1338,10 @@ dom.btnSpeed.addEventListener('click', () => {
 
   function syncChaupaiHighlight(currentTime) {
     if (tapSyncActive) return; // टैप-सिंक के दौरान पुरानी हाइलाइट बंद
+    if (!state.autoScroll) {
+      clearHighlights();
+      return;
+    }
     let activeCard = null;
     const scale = getAudioTimeScale();
 
