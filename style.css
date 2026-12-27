@@ -2114,3 +2114,132 @@ body.mode-audio-only .verse-bhavarth {
   height: 17px;
 }
 
+/* ==========================================================================
+   SUBTLE 3D TACTILE DEPTH FOR CLICKABLE BUTTONS & SYMBOLS (हल्का 3D प्रभाव)
+   ========================================================================== */
+.icon-btn,
+.aarti-open-btn,
+.hero-quick-btn,
+.tab-btn,
+.aarti-tab-pill,
+.aarti-open-pill,
+.view-btn,
+.font-btn,
+.bhavarth-toggle-all,
+.verse-action-btn,
+.chip-btn,
+.btn-secondary,
+.btn-play-master,
+.btn-ctrl,
+.btn-goto-aarti,
+.at-btn,
+.at-hbtn,
+.at-speed-btn {
+  box-shadow:
+    0 3px 0 rgba(120, 53, 15, 0.24),
+    0 5px 12px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.2s ease;
+}
+
+[data-theme="dark"] .icon-btn,
+[data-theme="dark"] .aarti-open-btn,
+[data-theme="dark"] .hero-quick-btn,
+[data-theme="dark"] .tab-btn,
+[data-theme="dark"] .aarti-tab-pill,
+[data-theme="dark"] .aarti-open-pill,
+[data-theme="dark"] .view-btn,
+[data-theme="dark"] .font-btn,
+[data-theme="dark"] .bhavarth-toggle-all,
+[data-theme="dark"] .verse-action-btn,
+[data-theme="dark"] .chip-btn,
+[data-theme="dark"] .btn-secondary,
+[data-theme="dark"] .btn-play-master,
+[data-theme="dark"] .btn-ctrl,
+[data-theme="dark"] .btn-goto-aarti,
+[data-theme="dark"] .at-btn,
+[data-theme="dark"] .at-hbtn,
+[data-theme="dark"] .at-speed-btn {
+  box-shadow:
+    0 3px 0 rgba(0, 0, 0, 0.55),
+    0 5px 14px rgba(0, 0, 0, 0.36),
+    inset 0 1px 0 rgba(255, 224, 178, 0.22);
+}
+
+.icon-btn:hover,
+.aarti-open-btn:hover,
+.hero-quick-btn:hover,
+.tab-btn:hover,
+.aarti-tab-pill:hover,
+.aarti-open-pill:hover,
+.view-btn:hover,
+.font-btn:hover,
+.bhavarth-toggle-all:hover,
+.verse-action-btn:hover,
+.chip-btn:hover,
+.btn-secondary:hover,
+.btn-play-master:hover,
+.btn-ctrl:hover,
+.at-btn:hover,
+.at-hbtn:hover,
+.at-speed-btn:hover {
+  transform: translateY(-1px);
+}
+
+.icon-btn:active,
+.aarti-open-btn:active,
+.hero-quick-btn:active,
+.tab-btn:active,
+.aarti-tab-pill:active,
+.aarti-open-pill:active,
+.view-btn:active,
+.font-btn:active,
+.bhavarth-toggle-all:active,
+.verse-action-btn:active,
+.chip-btn:active,
+.btn-secondary:active,
+.btn-play-master:active,
+.btn-ctrl:active,
+.btn-goto-aarti:active,
+.at-btn:active,
+.at-hbtn:active,
+.at-speed-btn:active {
+  transform: translateY(2px);
+  box-shadow:
+    0 1px 0 rgba(120, 53, 15, 0.25),
+    0 2px 5px rgba(0, 0, 0, 0.14),
+    inset 0 1px 2px rgba(0, 0, 0, 0.14);
+}
+
+/* Big Jaap Touch Circle subtle 3D */
+.jaap-counter-display {
+  box-shadow:
+    0 6px 0 rgba(180, 83, 9, 0.28),
+    0 12px 26px rgba(139, 69, 19, 0.18),
+    inset 0 2px 0 rgba(255, 255, 255, 0.75);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+
+.jaap-counter-display:active {
+  transform: translateY(3px) scale(0.985);
+  box-shadow:
+    0 2px 0 rgba(180, 83, 9, 0.30),
+    0 5px 12px rgba(139, 69, 19, 0.16),
+    inset 0 2px 4px rgba(0, 0, 0, 0.14);
+}
+
+/* Subtle 3D Embossed Depth on Symbols & Icons */
+.brand-symbol,
+.name-card {
+  box-shadow:
+    0 3px 0 rgba(139, 69, 19, 0.16),
+    0 5px 12px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+.ui-icon,
+.diya-icon {
+  filter: drop-shadow(0 1px 1.2px rgba(0, 0, 0, 0.22));
+}
+
+
