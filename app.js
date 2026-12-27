@@ -681,7 +681,20 @@ const CHALISA_DATA = {
     "viboff": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"8\" y=\"3.5\" width=\"8\" height=\"17\" rx=\"2.2\"/><path d=\"M4.5 9v6\"/><path d=\"M19.5 9v6\"/><path d=\"M1.8 11v2\"/><path d=\"M22.2 11v2\"/><path d=\"M3 3l18 18\"/></svg>",
     "vol": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M11 5L6.5 9H3v6h3.5l4.5 4z\"/><path d=\"M15.5 8.7a4.7 4.7 0 0 1 0 6.6\"/><path d=\"M18.6 5.8a9 9 0 0 1 0 12.4\"/></svg>",
     "mute": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M11 5L6.5 9H3v6h3.5l4.5 4z\"/><path d=\"M16 9.5l5 5\"/><path d=\"M21 9.5l-5 5\"/></svg>",
-    "music": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 17.5V5.5l11-2v12\"/><circle cx=\"6\" cy=\"17.5\" r=\"3\"/><circle cx=\"17\" cy=\"15.5\" r=\"3\"/></svg>"
+    "music": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M9 17.5V5.5l11-2v12\"/><circle cx=\"6\" cy=\"17.5\" r=\"3\"/><circle cx=\"17\" cy=\"15.5\" r=\"3\"/></svg>",
+    "sun": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41\"/></svg>",
+    "moon": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z\"/></svg>",
+    "copy": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"9\" y=\"9\" width=\"11\" height=\"11\" rx=\"2\"/><path d=\"M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1\"/></svg>",
+    "share": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"18\" cy=\"5\" r=\"3\"/><circle cx=\"6\" cy=\"12\" r=\"3\"/><circle cx=\"18\" cy=\"19\" r=\"3\"/><path d=\"M8.6 13.5l6.8 4M15.4 6.5l-6.8 4\"/></svg>",
+    "image": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2\"/><circle cx=\"8.5\" cy=\"9.5\" r=\"1.5\"/><path d=\"M21 15l-5-5L5 20\"/></svg>",
+    "star": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2.8l2.8 5.7 6.3.9-4.5 4.4 1.1 6.3L12 17.1l-5.7 3 1.1-6.3-4.5-4.4 6.3-.9z\"/></svg>",
+    "starFilled": "<svg class=\"ui-icon filled\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 2.8l2.8 5.7 6.3.9-4.5 4.4 1.1 6.3L12 17.1l-5.7 3 1.1-6.3-4.5-4.4 6.3-.9z\"/></svg>",
+    "book": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M4 5.5A2.5 2.5 0 0 1 6.5 3H12v17H6.5A2.5 2.5 0 0 0 4 22V5.5z\"/><path d=\"M20 5.5A2.5 2.5 0 0 0 17.5 3H12v17h5.5A2.5 2.5 0 0 1 20 22V5.5z\"/></svg>",
+    "diya": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M12 3c2 2.5 3 4.5 2 6.5a2.3 2.3 0 0 1-4 0C9 7.5 10 5.5 12 3z\"/><path d=\"M4 13.5c0 3.6 3.6 6 8 6s8-2.4 8-6H4z\"/></svg>",
+    "bell": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9\"/><path d=\"M13.73 21a2 2 0 0 1-3.46 0\"/></svg>",
+    "bellOff": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M13.73 21a2 2 0 0 1-3.46 0\"/><path d=\"M18.63 13A17.89 17.89 0 0 1 18 8\"/><path d=\"M6.26 6.26A5.86 5.86 0 0 0 6 8c0 7-3 9-3 9h14\"/><path d=\"M18 8a6 6 0 0 0-9.33-5\"/><path d=\"M2 2l20 20\"/></svg>",
+    "flag": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 21V4\"/><path d=\"M5 5h12l-2.5 4L17 13H5\"/></svg>",
+    "bow": "<svg class=\"ui-icon\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 19L19 5\"/><path d=\"M13 5h6v6\"/><path d=\"M6 12l6 6\"/></svg>"
   };
 
   const dom = {
@@ -802,18 +815,18 @@ const CHALISA_DATA = {
             <div class="verse-actions">
               <button class="verse-action-btn verse-play-btn" title="यहाँ से ऑडियो बजाएं (Play/Sync here)" onclick="window.hanumanApp.seekTo(${doha.start}, '${doha.label}')">${ICONS.play}</button>
               <button class="verse-action-btn ${isBookmarked ? 'bookmarked' : ''}" title="बुकमार्क करें" onclick="window.hanumanApp.toggleBookmark('${doha.id}', '${doha.label}')">
-                ${isBookmarked ? '★' : '☆'}
+                ${isBookmarked ? ICONS.starFilled : ICONS.star}
               </button>
-              <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${doha.id}')">📋</button>
-              <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${doha.id}')">↗</button>
-              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${doha.id}')">🖼</button>
+              <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${doha.id}')">${ICONS.copy}</button>
+              <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${doha.id}')">${ICONS.share}</button>
+              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${doha.id}')">${ICONS.image}</button>
             </div>
           </div>
           <div class="verse-text doha-text">
             ${doha.lines[0]}<br>${doha.lines[1]}
           </div>
           <button class="chip-btn" style="margin-top:6px; font-size:0.75rem;" onclick="window.hanumanApp.toggleBhavarth('${doha.id}')">
-            📖 भावार्थ
+            ${ICONS.book} भावार्थ
           </button>
           <div class="verse-bhavarth ${state.showAllBhavarth ? 'visible' : ''}" id="bhavarth-${doha.id}">
             <span class="bhavarth-label">सरल भावार्थ:</span> ${doha.bhavarth}
@@ -833,18 +846,18 @@ const CHALISA_DATA = {
             <div class="verse-actions">
               <button class="verse-action-btn verse-play-btn" title="यहाँ से ऑडियो बजाएं (Play/Sync here)" onclick="window.hanumanApp.seekTo(${chaupai.start}, 'चौपाई ${chaupai.num}')">${ICONS.play}</button>
               <button class="verse-action-btn ${isBookmarked ? 'bookmarked' : ''}" title="बुकमार्क करें" onclick="window.hanumanApp.toggleBookmark('${verseId}', 'चौपाई ${chaupai.num}')">
-                ${isBookmarked ? '★' : '☆'}
+                ${isBookmarked ? ICONS.starFilled : ICONS.star}
               </button>
-              <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${verseId}')">📋</button>
-              <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${verseId}')">↗</button>
-              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${verseId}')">🖼</button>
+              <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${verseId}')">${ICONS.copy}</button>
+              <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${verseId}')">${ICONS.share}</button>
+              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${verseId}')">${ICONS.image}</button>
             </div>
           </div>
           <div class="verse-text">
             ${chaupai.lines[0]}<br>${chaupai.lines[1]}
           </div>
           <button class="chip-btn" style="margin-top:6px; font-size:0.75rem;" onclick="window.hanumanApp.toggleBhavarth('${verseId}')">
-            📖 भावार्थ
+            ${ICONS.book} भावार्थ
           </button>
           <div class="verse-bhavarth ${state.showAllBhavarth ? 'visible' : ''}" id="bhavarth-${verseId}">
             <span class="bhavarth-label">सरल भावार्थ:</span> ${chaupai.bhavarth}
@@ -863,18 +876,18 @@ const CHALISA_DATA = {
           <div class="verse-actions">
             <button class="verse-action-btn verse-play-btn" title="यहाँ से ऑडियो बजाएं (Play/Sync here)" onclick="window.hanumanApp.seekTo(${closing.start}, '${closing.label}')">${ICONS.play}</button>
             <button class="verse-action-btn ${isClosingBookmarked ? 'bookmarked' : ''}" title="बुकमार्क करें" onclick="window.hanumanApp.toggleBookmark('${closing.id}', '${closing.label}')">
-              ${isClosingBookmarked ? '★' : '☆'}
+              ${isClosingBookmarked ? ICONS.starFilled : ICONS.star}
             </button>
-            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${closing.id}')">📋</button>
-            <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${closing.id}')">↗</button>
-              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${closing.id}')">🖼</button>
+            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${closing.id}')">${ICONS.copy}</button>
+            <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('${closing.id}')">${ICONS.share}</button>
+              <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('${closing.id}')">${ICONS.image}</button>
           </div>
         </div>
         <div class="verse-text doha-text">
           ${closing.lines[0]}<br>${closing.lines[1]}
         </div>
         <button class="chip-btn" style="margin-top:6px; font-size:0.75rem;" onclick="window.hanumanApp.toggleBhavarth('${closing.id}')">
-          📖 भावार्थ
+          ${ICONS.book} भावार्थ
         </button>
         <div class="verse-bhavarth ${state.showAllBhavarth ? 'visible' : ''}" id="bhavarth-${closing.id}">
           <span class="bhavarth-label">सरल भावार्थ:</span> ${closing.bhavarth}
@@ -907,7 +920,7 @@ const CHALISA_DATA = {
       <article class="verse-card doha-card" id="bb-intro">
         <div class="verse-meta">
           <span class="verse-badge">${BAJRANG_BAAN_DATA.dohaIntro.label}</span>
-          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('bb-intro')">📋</button>
+          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('bb-intro')">${ICONS.copy}</button>
         </div>
         <div class="verse-text doha-text">
           ${BAJRANG_BAAN_DATA.dohaIntro.lines[0]}<br>${BAJRANG_BAAN_DATA.dohaIntro.lines[1]}
@@ -924,7 +937,7 @@ const CHALISA_DATA = {
         <article class="verse-card" id="${vId}">
           <div class="verse-meta">
             <span class="verse-badge">पद ${v.num}</span>
-            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${vId}')">📋</button>
+            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${vId}')">${ICONS.copy}</button>
           </div>
           <div class="verse-text">
             ${v.lines[0]}<br>${v.lines[1]}
@@ -940,7 +953,7 @@ const CHALISA_DATA = {
       <article class="verse-card doha-card" id="bb-outro">
         <div class="verse-meta">
           <span class="verse-badge">${BAJRANG_BAAN_DATA.dohaOutro.label}</span>
-          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('bb-outro')">📋</button>
+          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('bb-outro')">${ICONS.copy}</button>
         </div>
         <div class="verse-text doha-text">
           ${BAJRANG_BAAN_DATA.dohaOutro.lines[0]}<br>${BAJRANG_BAAN_DATA.dohaOutro.lines[1]}
@@ -971,7 +984,7 @@ const CHALISA_DATA = {
         <article class="verse-card" id="${vId}">
           <div class="verse-meta">
             <span class="verse-badge">छंद ${v.num}</span>
-            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${vId}')">📋</button>
+            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('${vId}')">${ICONS.copy}</button>
           </div>
           <div class="verse-text" style="text-align: left; line-height: calc(2 * var(--lh-mult, 1));">
             ${v.lines.join('<br>')}
@@ -987,7 +1000,7 @@ const CHALISA_DATA = {
       <article class="verse-card doha-card" id="ashtak-doha">
         <div class="verse-meta">
           <span class="verse-badge">${ASHTAK_DATA.dohaOutro.label}</span>
-          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('ashtak-doha')">📋</button>
+          <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('ashtak-doha')">${ICONS.copy}</button>
         </div>
         <div class="verse-text doha-text">
           ${ASHTAK_DATA.dohaOutro.lines[0]}<br>${ASHTAK_DATA.dohaOutro.lines[1]}
@@ -1018,18 +1031,18 @@ const CHALISA_DATA = {
         <!-- Sub-Tabs -->
         <div class="aarti-tabs-bar">
           <button class="aarti-tab-pill ${state.activeAarti === 'hanuman' ? 'active' : ''}" onclick="window.hanumanApp && window.hanumanApp.switchAarti('hanuman')">
-            🚩 हनुमान आरती
+            ${ICONS.flag} हनुमान आरती
           </button>
           <button class="aarti-tab-pill ${state.activeAarti === 'ram' ? 'active' : ''}" onclick="window.hanumanApp && window.hanumanApp.switchAarti('ram')">
-            🏹 श्री राम स्तुति
+            ${ICONS.bow} श्री राम स्तुति
           </button>
           <button class="aarti-tab-pill ${state.activeAarti === 'ramayan' ? 'active' : ''}" onclick="window.hanumanApp && window.hanumanApp.switchAarti('ramayan')">
-            📖 रामायण आरती
+            ${ICONS.book} रामायण आरती
           </button>
         </div>
 
         <div class="aarti-open-row">
-          <button class="aarti-open-pill" onclick="window.hanumanApp.toggleAartiDock()">🪔 आरती थाल खोलें</button>
+          <button class="aarti-open-pill" onclick="window.hanumanApp.toggleAartiDock()">${ICONS.diya} आरती थाल खोलें</button>
         </div>
       </div>
 
@@ -1038,9 +1051,9 @@ const CHALISA_DATA = {
         <div class="verse-meta">
           <span class="verse-badge">${currentAarti.badge}</span>
           <div class="verse-actions">
-            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('aarti-full')">📋</button>
-            <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('aarti-full')">↗</button>
-            <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('aarti-full')">🖼</button>
+            <button class="verse-action-btn" title="कॉपी करें" onclick="window.hanumanApp.copyVerse('aarti-full')">${ICONS.copy}</button>
+            <button class="verse-action-btn" title="शेयर करें" onclick="window.hanumanApp.shareVerse('aarti-full')">${ICONS.share}</button>
+            <button class="verse-action-btn" title="इमेज बनाकर शेयर करें" onclick="window.hanumanApp.shareVerseImage('aarti-full')">${ICONS.image}</button>
           </div>
         </div>
         <div class="verse-text" style="line-height: calc(2.15 * var(--lh-mult, 1));">
@@ -1325,7 +1338,7 @@ dom.btnSpeed.addEventListener('click', () => {
     clearTimeout(userScrollTimeout);
     userScrollTimeout = setTimeout(() => {
       isUserInteractingWithScroll = false;
-    }, 6000); // Resume auto-scroll 6s after user stops touching
+    }, 1800); // Resume auto-scroll 1.8s after user stops touching
   }
 
   function getAudioTimeScale() {
@@ -1515,7 +1528,7 @@ function animateScrollTo(targetY) {
     window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   if (reduceMotion || Math.abs(dist) < 2) {
-    window.scrollTo(0, destinationY);
+    window.scrollTo({ top: destinationY, behavior: 'auto' });
     return;
   }
 
@@ -1525,12 +1538,11 @@ function animateScrollTo(targetY) {
     ? Math.max(0.25, Math.min(2, rawSpeed))
     : 1;
 
-  // Distance ke hisaab se duration calculate karo.
-  // 1x par lagbhag 650ms per viewport height.
+  // Distance ke hisaab se duration calculate karo (max 700ms taaki lamba jump bhi fast rahe).
   const viewportHeight = Math.max(1, window.innerHeight);
   const distanceFactor = Math.abs(dist) / viewportHeight;
 
-const duration = (650 * distanceFactor) / speed;
+  const duration = Math.min(700, Math.max(180, (480 * distanceFactor) / speed));
 
   const startTime = performance.now();
 
@@ -1553,7 +1565,7 @@ const duration = (650 * distanceFactor) / speed;
     const currentY =
       startY + dist * ease(progress);
 
-    window.scrollTo(0, currentY);
+    window.scrollTo({ top: currentY, behavior: 'auto' });
 
     if (progress < 1) {
       requestAnimationFrame(step);
@@ -1631,10 +1643,10 @@ const duration = (650 * distanceFactor) / speed;
     localStorage.setItem('agy_hanuman_theme', theme);
 
     if (theme === 'dark') {
-      dom.themeToggleBtn.innerHTML = '☀️';
+      dom.themeToggleBtn.innerHTML = ICONS.sun;
       dom.themeToggleBtn.title = 'दिन का रूप (Light Mode)';
     } else {
-      dom.themeToggleBtn.innerHTML = '🌙';
+      dom.themeToggleBtn.innerHTML = ICONS.moon;
       dom.themeToggleBtn.title = 'रात्रि भक्ति (Dark Mode)';
     }
   }
@@ -2739,10 +2751,10 @@ const duration = (650 * distanceFactor) / speed;
   function updateJaapToggleButtons() {
     const s = document.getElementById('jaapSoundBtn');
     const v = document.getElementById('jaapVibrateBtn');
-    if (s) s.textContent = state.jaapSound ? '🔔 आवाज़: चालू' : '🔕 आवाज़: बंद';
+    if (s) s.innerHTML = (state.jaapSound ? ICONS.bell : ICONS.bellOff) + (state.jaapSound ? ' आवाज़: चालू' : ' आवाज़: बंद');
     if (v) {
       if (!navigator.vibrate) { v.style.display = 'none'; return; }
-      v.textContent = state.jaapVibrate ? '📳 कंपन: चालू' : '📴 कंपन: बंद';
+      v.innerHTML = (state.jaapVibrate ? ICONS.vib : ICONS.viboff) + (state.jaapVibrate ? ' कंपन: चालू' : ' कंपन: बंद');
     }
   }
 
@@ -3233,10 +3245,6 @@ const duration = (650 * distanceFactor) / speed;
     applyFontScale(state.fontScale);
 
     renderChalisa();
-    renderBajrangBaan();
-    renderAshtak();
-    renderAarti();
-    renderNamavali();
 
     initAudioPlayer();
     initJaapCounter();
@@ -3244,6 +3252,14 @@ const duration = (650 * distanceFactor) / speed;
     registerServiceWorker();
     initWakeLock();
     initEnhancements();
+
+    // बाकी टैब्स को अगले फ्रेम में रेंडर करें ताकि शुरुआती लोड तुरंत हो
+    requestAnimationFrame(() => {
+      renderBajrangBaan();
+      renderAshtak();
+      renderAarti();
+      renderNamavali();
+    });
 
     console.log('॥ श्री हनुमान जी महाराज की जय ॥ App initialized successfully.');
   }
